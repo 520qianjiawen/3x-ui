@@ -602,6 +602,9 @@ update_x-ui() {
         tag_version="${XUI_UPDATE_TAG}"
         requested_tag="${XUI_UPDATE_TAG}"
         echo -e "${green}Using update tag: ${tag_version}${plain}"
+    elif [[ -n "$1" ]]; then
+        tag_version="$1"
+        echo -e "${green}Using update tag: ${tag_version}${plain}"
     else
         tag_version=$("${curl_cmd[@]}" -Ls "https://api.github.com/repos/${xui_repo}/releases/latest" 2> /dev/null | sed -nE 's/.*"tag_name"[[:space:]]*:[[:space:]]*"([^"]+)".*/\1/p')
         if [[ -z "$tag_version" ]]; then
