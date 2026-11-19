@@ -115,12 +115,12 @@ var defaultValueMap = map[string]string{
 	"tgBotBackup":                 "false",
 	"tgCpu":                       "80",
 	"tgMemory":                    "80",
-	"tgLang":                      "en-US",
+	"tgLang":                      "zh-CN",
 	"wechatEnable":                "false",
 	"wechatMode":                  "wecom",
 	"wechatWebhookURL":            "",
 	"wechatToken":                 "",
-	"wechatLang":                  "en-US",
+	"wechatLang":                  "zh-CN",
 	"wechatReportEnable":          "false",
 	"wechatRunTime":               "@daily",
 	"wechatEnabledEvents":         "login.attempt,cpu.high",
@@ -310,7 +310,7 @@ var defaultValueMap = map[string]string{
 	"discordBotBackup":     "false",
 	"discordCpu":           "80",
 	"discordMemory":        "80",
-	"discordLang":          "en-US",
+	"discordLang":          "zh-CN",
 	"discordEnabledEvents": "login.attempt,cpu.high",
 }
 
