@@ -1,6 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
 
-import { HttpUtil } from '@/utils';
 import { keys } from '@/api/queryKeys';
 import type { SponsorList } from '@/generated/types';
 
